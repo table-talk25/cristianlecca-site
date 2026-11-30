@@ -1,0 +1,102 @@
+[
+  {
+    "id": "diario-della-gratitudine-21-giorni",
+    "titolo": "Il Diario della Gratitudine",
+    "formato": "breve",
+    "etichetta": "21 giorni",
+    "descrizione": "Mattino e sera, 21 giorni per notare ciò che va bene. Una pagina al giorno con affermazioni, e una pagina di revisione dopo la prima e la seconda settimana.",
+    "copertina": "/assets/quaderni/diario-della-gratitudine-21-giorni.webp",
+    "amazon_url": "https://www.amazon.it/dp/B0HT8H31LV",
+    "attivo": true
+  },
+  {
+    "id": "svuota-la-mente-21-serate",
+    "titolo": "Svuota la Mente",
+    "formato": "breve",
+    "etichetta": "21 serate",
+    "descrizione": "Il quaderno serale per chiudere la giornata con la testa più leggera. Scrivi ciò che hai in testa, separi ciò su cui puoi agire da ciò che non dipende da te e chiudi con una frase calma e quattro respiri lenti.",
+    "copertina": "/assets/quaderni/svuota-la-mente-21-serate.webp",
+    "amazon_url": "https://www.amazon.it/dp/B0HT8LN8Q1",
+    "attivo": true
+  },
+  {
+    "id": "planner-delle-abitudini-21-giorni",
+    "titolo": "Il Planner delle Abitudini",
+    "formato": "breve",
+    "etichetta": "21 giorni",
+    "descrizione": "Scegli le abitudini su cui lavorare, segna ogni giorno il tuo tracker e rileggi come sta andando.",
+    "copertina": "/assets/quaderni/planner-delle-abitudini-21-giorni.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "diario-delle-emozioni-21-giorni",
+    "titolo": "Il Diario delle Emozioni",
+    "formato": "breve",
+    "etichetta": "21 giorni",
+    "descrizione": "Una pagina guidata al giorno per dare un nome a ciò che senti e chiederti di cosa hai bisogno.",
+    "copertina": "/assets/quaderni/diario-delle-emozioni-21-giorni.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "diario-della-gratitudine-90-giorni",
+    "titolo": "Il Diario della Gratitudine",
+    "formato": "completo",
+    "etichetta": "90 giorni",
+    "descrizione": "Mattino e sera, per notare ciò che va bene. Con affermazioni e revisione settimanale.",
+    "copertina": "/assets/quaderni/diario-della-gratitudine-90-giorni.webp",
+    "amazon_url": "https://www.amazon.it/dp/B0HSQMY1D5",
+    "attivo": true
+  },
+  {
+    "id": "svuota-la-mente",
+    "titolo": "Svuota la Mente",
+    "formato": "completo",
+    "etichetta": "",
+    "descrizione": "Il quaderno serale per lasciare i pensieri sulla carta e chiudere la giornata più leggero.",
+    "copertina": "/assets/quaderni/svuota-la-mente.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "diario-del-sonno-e-della-sera",
+    "titolo": "Il Diario del Sonno e della Sera",
+    "formato": "completo",
+    "etichetta": "52 settimane",
+    "descrizione": "Un tracker settimanale del sonno e una routine serale gentile.",
+    "copertina": "/assets/quaderni/diario-del-sonno-e-della-sera.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "planner-delle-abitudini-90-giorni",
+    "titolo": "Il Planner delle Abitudini",
+    "formato": "completo",
+    "etichetta": "90 giorni",
+    "descrizione": "Cinque abitudini, un tracker mensile e una revisione ogni settimana.",
+    "copertina": "/assets/quaderni/planner-delle-abitudini-90-giorni.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "planner-settimanale-non-datato",
+    "titolo": "Planner Settimanale Non Datato",
+    "formato": "completo",
+    "etichetta": "52 settimane",
+    "descrizione": "52 settimane senza date, con calendari e revisioni trimestrali. Inizia quando vuoi.",
+    "copertina": "/assets/quaderni/planner-settimanale-non-datato.webp",
+    "amazon_url": "",
+    "attivo": true
+  },
+  {
+    "id": "diario-delle-emozioni",
+    "titolo": "Il Diario delle Emozioni",
+    "formato": "completo",
+    "etichetta": "",
+    "descrizione": "Dai un nome a ciò che senti, con il vocabolario delle emozioni e l'anno a colori dell'umore.",
+    "copertina": "/assets/quaderni/diario-delle-emozioni.webp",
+    "amazon_url": "",
+    "attivo": true
+  }
+]
