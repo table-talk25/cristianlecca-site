@@ -118,7 +118,7 @@
   .q-bottom { padding-bottom: 72px; }
   @media (min-width: 640px) {
     .q-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .q-card { grid-template-columns: minmax(0, 1fr); }
+    .q-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr; align-content: stretch; }
     .q-cover, .q-head, .q-body { grid-column: 1; }
     .q-cover { grid-row: 1; } .q-head { grid-row: 2; } .q-body { grid-row: 3; flex: 1; }
     .q-title { font-size: 20px; }
