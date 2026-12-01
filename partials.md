@@ -243,6 +243,7 @@ Usare su: Home, Metodo, Chi sono, Contenuti, Sessione di Svolta, Reset Notturno.
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/chi-sono/">Chi sono</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/contenuti/">Contenuti</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/blog/">Blog</a></li>
+        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/quaderni/">Quaderni</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/sessione-di-svolta/">Sessione di Svolta</a></li>
       </ul>
     </div>
