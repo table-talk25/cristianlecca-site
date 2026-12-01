@@ -1,0 +1,11 @@
+/* Sottomenu "Contenuti" (Podcast e video, Quaderni) */
+.nav-sub { position: relative; display: inline-flex; align-items: center; }
+.nav-sub > a::after { content: ''; display: inline-block; margin-left: 6px; vertical-align: middle; border: solid currentColor; border-width: 0 2px 2px 0; padding: 2.5px; transform: rotate(45deg) translateY(-2px); }
+.nav-sub-menu { position: absolute; top: 100%; left: -14px; min-width: 210px; margin: 0; padding: 18px 0 0; list-style: none; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .15s ease, transform .15s ease, visibility .15s; z-index: 60; }
+.nav-sub-menu > li { background: #191c1e; border-left: 1px solid rgba(245,247,250,.12); border-right: 1px solid rgba(245,247,250,.12); }
+.nav-sub-menu > li:first-child { border-top: 1px solid rgba(245,247,250,.12); border-radius: 14px 14px 0 0; }
+.nav-sub-menu > li:last-child { border-bottom: 1px solid rgba(245,247,250,.12); border-radius: 0 0 14px 14px; }
+.nav-sub:hover .nav-sub-menu, .nav-sub:focus-within .nav-sub-menu { opacity: 1; visibility: visible; transform: none; }
+.nav-sub-menu a { display: block; padding: 12px 18px; white-space: nowrap; }
+.nav-sub-menu a[aria-current="page"] { color: #49C7A5; }
+#mobile-menu a.sub { padding-left: 2rem; opacity: .9; }

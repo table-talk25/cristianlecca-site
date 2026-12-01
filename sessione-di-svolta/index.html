@@ -62,6 +62,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/assets/css/tw-svolta.css"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"La sessione è gratuita?","acceptedAnswer":{"@type":"Answer","text":"La Sessione di Svolta ha un costo d'investimento poiché rappresenta un lavoro professionale mirato e non una semplice call conoscitiva commerciale."}},{"@type":"Question","name":"Cosa succede se dopo la sessione voglio continuare?","acceptedAnswer":{"@type":"Answer","text":"A fine sessione, se riterremo entrambi che ci siano i presupposti per un lavoro più profondo, ti illustrerò le modalità dei miei percorsi di affiancamento."}},{"@type":"Question","name":"È una seduta di psicoterapia?","acceptedAnswer":{"@type":"Answer","text":"No. È una sessione di coaching strategico e analisi dinamica. Se il tuo problema richiede un intervento clinico, ti suggerirò di rivolgerti a un professionista sanitario."}},{"@type":"Question","name":"Cosa mi serve per la sessione?","acceptedAnswer":{"@type":"Answer","text":"Solo Zoom e 45 minuti senza interruzioni in un posto tranquillo. Prima della sessione riceverai un questionario breve per arrivarci già con una buona direzione."}}]}]}</script>
+<link rel="stylesheet" href="/assets/css/nav-sub.css"/>
 </head>
 <body class="font-body-md text-body-md">
 
@@ -74,9 +75,14 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <div class="hidden md:flex gap-8 items-center">
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/">Home</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/metodo/">Metodo</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Contenuti</a>
+      <div class="nav-sub">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/" aria-haspopup="true">Contenuti</a>
+        <ul class="nav-sub-menu">
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Podcast e video</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni di IpnosiApplicata</a></li>
+        </ul>
+      </div>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/blog/">Blog</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/chi-sono/">Chi sono</a>
       <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/sessione-di-svolta/">Sessione di Svolta</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -93,8 +99,8 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <a href="/">Home</a>
     <a href="/metodo/">Metodo</a>
     <a href="/contenuti/">Contenuti</a>
+    <a class="sub" href="/quaderni/">Quaderni di IpnosiApplicata</a>
     <a href="/blog/">Blog</a>
-    <a href="/quaderni/">Quaderni</a>
     <a href="/chi-sono/">Chi sono</a>
     <a href="/sessione-di-svolta/">Sessione di Svolta</a>
     <a class="flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -426,7 +432,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/chi-sono/">Chi sono</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/contenuti/">Contenuti</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/blog/">Blog</a></li>
-        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/quaderni/">Quaderni</a></li>
+        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/quaderni/">Quaderni di IpnosiApplicata</a></li>
         <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/sessione-di-svolta/">Sessione di Svolta</a></li>
       </ul>
     </div>
