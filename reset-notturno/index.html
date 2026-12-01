@@ -73,6 +73,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 </script>
 <link rel="stylesheet" href="/assets/css/tw-base.css"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto dura ogni audio?","acceptedAnswer":{"@type":"Answer","text":"Ogni sessione dura circa 12-15 minuti, il tempo ideale per indurre uno stato di rilassamento senza richiedere troppo tempo alla tua serata."}},{"@type":"Question","name":"Cosa mi serve per iniziare?","acceptedAnswer":{"@type":"Answer","text":"Ti servono solo un paio di cuffie di buona qualità, un posto tranquillo dove non verrai interrotto e 15 minuti prima di addormentarti."}},{"@type":"Question","name":"Sostituisce la terapia?","acceptedAnswer":{"@type":"Answer","text":"No, Reset Notturno è un percorso di coaching e self-help. È uno strumento di supporto eccellente ma non sostituisce il parere di un medico o uno psicoterapeuta."}},{"@type":"Question","name":"Cosa succede dopo l'acquisto?","acceptedAnswer":{"@type":"Answer","text":"Ricevi immediatamente l'accesso alle tracce audio e alla guida PDF. Puoi iniziare la stessa sera sul tuo smartphone, tablet o computer."}}]}]}</script>
+<link rel="stylesheet" href="/assets/css/nav-sub.css"/>
 </head>
 <body class="font-body-md text-body-md">
 
@@ -85,9 +86,14 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <div class="hidden md:flex gap-8 items-center">
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/">Home</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/metodo/">Metodo</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Contenuti</a>
+      <div class="nav-sub">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/" aria-haspopup="true">Contenuti</a>
+        <ul class="nav-sub-menu">
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Podcast e video</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni</a></li>
+        </ul>
+      </div>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/blog/">Blog</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/chi-sono/">Chi sono</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/sessione-di-svolta/">Sessione di Svolta</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -104,8 +110,8 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <a href="/">Home</a>
     <a href="/metodo/">Metodo</a>
     <a href="/contenuti/">Contenuti</a>
+    <a class="sub" href="/quaderni/">Quaderni</a>
     <a href="/blog/">Blog</a>
-    <a href="/quaderni/">Quaderni</a>
     <a href="/chi-sono/">Chi sono</a>
     <a href="/sessione-di-svolta/">Sessione di Svolta</a>
     <a class="flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">

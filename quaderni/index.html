@@ -178,6 +178,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 </script>
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/assets/css/tw-funnel.css"/>
+<link rel="stylesheet" href="/assets/css/nav-sub.css"/>
 <script type="application/ld+json" id="quaderni-jsonld">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://cristianlecca.it/quaderni/#page","url":"https://cristianlecca.it/quaderni/","name":"Quaderni di IpnosiApplicata","description":"Quaderni guidati di Cristian Lecca per scrivere, riflettere e organizzare le tue giornate: il formato breve da 21 giorni e i quaderni completi.","inLanguage":"it","isPartOf":{"@id":"https://cristianlecca.it/#website"},"author":{"@id":"https://cristianlecca.it/#person"},"mainEntity":{"@type":"ItemList","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://cristianlecca.it/quaderni/diario-della-gratitudine-21-giorni/","name":"Il Diario della Gratitudine, 21 giorni"},{"@type":"ListItem","position":2,"url":"https://cristianlecca.it/quaderni/svuota-la-mente-21-serate/","name":"Svuota la Mente, 21 serate"},{"@type":"ListItem","position":3,"url":"https://cristianlecca.it/quaderni/diario-della-gratitudine-90-giorni/","name":"Il Diario della Gratitudine, 90 giorni"}]}},{"@type":"Person","@id":"https://cristianlecca.it/#person","name":"Cristian Lecca","url":"https://cristianlecca.it/chi-sono/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cristianlecca.it/"},{"@type":"ListItem","position":2,"name":"Quaderni","item":"https://cristianlecca.it/quaderni/"}]}]}</script>
 </head>
 <body class="font-body-md text-body-md">
@@ -190,9 +191,14 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <div class="hidden md:flex gap-8 items-center">
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/">Home</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/metodo/">Metodo</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Contenuti</a>
+      <div class="nav-sub">
+        <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/contenuti/" aria-haspopup="true">Contenuti</a>
+        <ul class="nav-sub-menu">
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Podcast e video</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/" aria-current="page">Quaderni</a></li>
+        </ul>
+      </div>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/blog/">Blog</a>
-      <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/quaderni/" aria-current="page">Quaderni</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/chi-sono/">Chi sono</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/sessione-di-svolta/">Sessione di Svolta</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -209,8 +215,8 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <a href="/">Home</a>
     <a href="/metodo/">Metodo</a>
     <a href="/contenuti/">Contenuti</a>
+    <a class="sub" href="/quaderni/">Quaderni</a>
     <a href="/blog/">Blog</a>
-    <a href="/quaderni/">Quaderni</a>
     <a href="/chi-sono/">Chi sono</a>
     <a href="/sessione-di-svolta/">Sessione di Svolta</a>
     <a class="flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">

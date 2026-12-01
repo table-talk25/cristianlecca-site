@@ -149,6 +149,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/assets/css/tw-base.css"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cristianlecca.it/#person","name":"Cristian Lecca","url":"https://cristianlecca.it/","image":"https://cristianlecca.it/assets/img/chi-sono-800.webp","jobTitle":"Hypno Mental Coach","address":{"@type":"PostalAddress","addressLocality":"Moncalieri","addressRegion":"TO","addressCountry":"IT"},"description":"Hypno Mental Coach specializzato nel Metodo IpnosiApplicata per trasformazione mentale, performance e consapevolezza.","knowsAbout":["IpnosiApplicata","Ipnosi eriksoniana","PNL","Coaching"],"founder":{"@id":"https://ipnosiapplicata.it/#organization"},"sameAs":["https://www.instagram.com/cristianleccacoach","https://www.facebook.com/cristianleccacoach","https://www.tiktok.com/@cristian_lecca","https://www.youtube.com/@cristianlecca","https://www.linkedin.com/in/cristian-lecca","https://x.com/CoachLecca","https://www.amazon.it/stores/author/B0HT6516Z5"]},{"@type":"Organization","@id":"https://ipnosiapplicata.it/#organization","name":"IpnosiApplicata","url":"https://ipnosiapplicata.it/","logo":"https://ipnosiapplicata.it/assets/logoIpnoApp.png","description":"Il Metodo IpnosiApplicata di Cristian Lecca: ipnosi, coaching e percorsi guidati per il cambiamento personale.","founder":{"@id":"https://cristianlecca.it/#person"},"address":{"@type":"PostalAddress","addressLocality":"Moncalieri","addressRegion":"TO","addressCountry":"IT"},"areaServed":{"@type":"Country","name":"Italia"}},{"@type":"WebSite","@id":"https://cristianlecca.it/#website","url":"https://cristianlecca.it/","name":"Cristian Lecca","inLanguage":"it-IT","publisher":{"@id":"https://cristianlecca.it/#person"}}]}</script>
+<link rel="stylesheet" href="/assets/css/nav-sub.css"/>
 </head>
 <body class="font-body-md text-body-md">
 
@@ -161,9 +162,14 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <div class="hidden md:flex gap-8 items-center">
       <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/">Home</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/metodo/">Metodo</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Contenuti</a>
+      <div class="nav-sub">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/" aria-haspopup="true">Contenuti</a>
+        <ul class="nav-sub-menu">
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Podcast e video</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni</a></li>
+        </ul>
+      </div>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/blog/">Blog</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/">Quaderni</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/chi-sono/">Chi sono</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/sessione-di-svolta/">Sessione di Svolta</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -180,8 +186,8 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <a href="/">Home</a>
     <a href="/metodo/">Metodo</a>
     <a href="/contenuti/">Contenuti</a>
+    <a class="sub" href="/quaderni/">Quaderni</a>
     <a href="/blog/">Blog</a>
-    <a href="/quaderni/">Quaderni</a>
     <a href="/chi-sono/">Chi sono</a>
     <a href="/sessione-di-svolta/">Sessione di Svolta</a>
     <a class="flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">

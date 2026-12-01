@@ -178,6 +178,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 </script>
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/assets/css/tw-funnel.css"/>
+<link rel="stylesheet" href="/assets/css/nav-sub.css"/>
 <script type="application/ld+json" id="quaderno-jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Book","@id":"https://cristianlecca.it/quaderni/diario-della-gratitudine-21-giorni/#libro","name":"Il Diario della Gratitudine, 21 giorni","author":{"@id":"https://cristianlecca.it/#person"},"inLanguage":"it","bookFormat":"https://schema.org/Paperback","numberOfPages":30,"image":"https://cristianlecca.it/assets/quaderni/diario-della-gratitudine-21-giorni.webp","description":"Questa è la versione breve del Diario della Gratitudine di Cristian Lecca: 21 giorni, una pagina al giorno, da compilare al mattino e alla sera. Ci sono 21 affermazioni, una per ogni giorno, e una revisione ogni settimana, per tutte e tre le settimane.","url":"https://cristianlecca.it/quaderni/diario-della-gratitudine-21-giorni/","sameAs":"https://www.amazon.it/dp/B0HT8H31LV"},{"@type":"Person","@id":"https://cristianlecca.it/#person","name":"Cristian Lecca","url":"https://cristianlecca.it/chi-sono/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cristianlecca.it/"},{"@type":"ListItem","position":2,"name":"Quaderni","item":"https://cristianlecca.it/quaderni/"},{"@type":"ListItem","position":3,"name":"Il Diario della Gratitudine, 21 giorni","item":"https://cristianlecca.it/quaderni/diario-della-gratitudine-21-giorni/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto è lungo questo diario?","acceptedAnswer":{"@type":"Answer","text":"È un quaderno di 30 pagine, pensato per 21 giorni."}},{"@type":"Question","name":"Cosa si scrive al mattino e la sera?","acceptedAnswer":{"@type":"Answer","text":"Ogni giorno ha una pagina con una parte per il mattino e una per la sera, e un'affermazione per ciascuno dei 21 giorni."}},{"@type":"Question","name":"Che differenza c'è tra la versione da 21 e da 90 giorni?","acceptedAnswer":{"@type":"Answer","text":"Questa versione dura 21 giorni e ha 30 pagine, con 21 affermazioni e una revisione ogni settimana. Quella da 90 giorni ha 108 pagine e 90 affermazioni, con una revisione ogni settimana."}},{"@type":"Question","name":"Dove si compra?","acceptedAnswer":{"@type":"Answer","text":"Su Amazon: in questa pagina trovi il pulsante «Vedi su Amazon»."}}]}]}</script>
 </head>
 <body class="font-body-md text-body-md">
@@ -190,9 +191,14 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <div class="hidden md:flex gap-8 items-center">
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/">Home</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/metodo/">Metodo</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Contenuti</a>
+      <div class="nav-sub">
+        <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/contenuti/" aria-haspopup="true">Contenuti</a>
+        <ul class="nav-sub-menu">
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/contenuti/">Podcast e video</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/quaderni/" aria-current="page">Quaderni</a></li>
+        </ul>
+      </div>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/blog/">Blog</a>
-      <a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="/quaderni/" aria-current="page">Quaderni</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/chi-sono/">Chi sono</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="/sessione-di-svolta/">Sessione di Svolta</a>
       <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
@@ -209,8 +215,8 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     <a href="/">Home</a>
     <a href="/metodo/">Metodo</a>
     <a href="/contenuti/">Contenuti</a>
+    <a class="sub" href="/quaderni/">Quaderni</a>
     <a href="/blog/">Blog</a>
-    <a href="/quaderni/">Quaderni</a>
     <a href="/chi-sono/">Chi sono</a>
     <a href="/sessione-di-svolta/">Sessione di Svolta</a>
     <a class="flex items-center gap-2" href="https://ipnosiapplicata.it/login/" target="_blank" rel="noopener">
