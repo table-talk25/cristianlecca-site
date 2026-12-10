@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Consenso cookie: deve restare il primo script (Consent Mode v2 + Pixel in attesa del consenso) -->
+<script src="/assets/consent.js"></script>
+<!-- Google tag (gtag.js) -->
+<!-- gtag.js viene caricato da /assets/consent.js solo dopo il consenso ai cookie statistici -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7HN92MQPKY', { linker: { domains: ['ipnosiapplicata.it', 'cal.eu'] } });
+</script>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Che donna sei dopo i 35? Il quiz di Cristian Lecca</title>
+<meta name="description" content="15 domande per capire quale schema sta guidando questa fase della tua vita. Alla fine ricevi il tuo profilo e un audio guidato gratuito."/>
+<link rel="canonical" href="https://cristianlecca.it/quizdonna/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://cristianlecca.it/quizdonna/"/>
+  <meta property="og:title" content="Che donna sei dopo i 35? Il quiz di Cristian Lecca"/>
+  <meta property="og:description" content="15 domande per capire quale schema sta guidando questa fase della tua vita. Alla fine ricevi il tuo profilo e un audio guidato gratuito."/>
+  <meta property="og:image" content="https://cristianlecca.it/assets/og-quizdonna.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Che donna sei dopo i 35? Il quiz di Cristian Lecca"/>
+  <meta name="twitter:description" content="15 domande per capire quale schema sta guidando questa fase della tua vita. Alla fine ricevi il tuo profilo e un audio guidato gratuito."/>
+  <meta name="twitter:image" content="https://cristianlecca.it/assets/og-quizdonna.jpg"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#FCF1EA"/>
+<link rel="stylesheet" href="/assets/fonts/fonts.css"/>
+<link rel="stylesheet" href="/assets/css/quizdonna.css"/>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1960582901451670');
+fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefined });
+</script>
+<!-- End Meta Pixel Code -->
+</head>
+<body class="qd">
+
+<a class="qd-vh" href="#contenuto">Vai al contenuto</a>
+<header class="qd-head">
+  <div class="qd-head-in">
+    <a class="qd-logo" href="/" aria-label="Cristian Lecca, home"><img src="/assets/Logo Lungo.png" alt="Cristian Lecca" width="450" height="90"/></a>
+    <a class="qd-back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Torna al sito</a>
+  </div>
+</header>
+
+<main class="qd-main" id="contenuto">
+  <div class="qd-wrap" id="qd-app">
+
+    <div id="qd-intro-box">
+      <h1>Che donna sei dopo i 35?</h1>
+      <p class="qd-sub">15 domande, circa 3 minuti. Alla fine scopri il tuo profilo e ricevi un audio guidato che ho registrato per te.</p>
+      <div class="qd-intro">
+        <p>«Dopo i 35 anni molte donne si accorgono che il modo in cui sono andate avanti finora non funziona più come prima. Il lavoro chiede di più, il corpo cambia, le priorità si spostano. Queste 15 domande ti aiutano a vedere quale schema sta guidando questa fase della tua vita.</p>
+        <p>Alla fine ricevi il tuo profilo e un audio guidato di circa un quarto d'ora, registrato da me per chi si riconosce in quel profilo. Non è un test psicologico e non dà diagnosi: è un modo per guardarti con un po' più di chiarezza.</p>
+        <p>Rispondi d'istinto, con la prima risposta che senti vera.»</p>
+        <span class="qd-firma">— Cristian Lecca</span>
+      </div>
+      <button type="button" class="qd-btn" id="qd-inizia">Inizia il quiz</button>
+      <noscript><p class="qd-err">Per fare il quiz serve JavaScript attivo nel browser.</p></noscript>
+    </div>
+
+    <section id="qd-quiz" hidden aria-label="Domande del quiz">
+      <div class="qd-progress">
+        <div class="qd-progress-riga"><strong id="qd-prog-label" aria-live="polite">1/15</strong><span id="qd-prog-pct">0%</span></div>
+        <div class="qd-track" id="qd-track" role="progressbar" aria-label="Avanzamento del quiz" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0"><div class="qd-fill" id="qd-fill"></div></div>
+      </div>
+      <h2 class="qd-dom" id="qd-dom" tabindex="-1"></h2>
+      <ul class="qd-risposte" id="qd-risposte" aria-labelledby="qd-dom"></ul>
+      <div class="qd-nav"><button type="button" class="qd-link-btn" id="qd-indietro" hidden>&larr; Indietro</button></div>
+    </section>
+
+    <section id="qd-form-box" hidden aria-labelledby="qd-form-titolo">
+      <h2 class="qd-form-titolo" id="qd-form-titolo" tabindex="-1">Il tuo profilo è pronto</h2>
+      <p class="qd-form-testo">Scrivi nome ed email: ti mostro il tuo profilo e ti mando l'audio guidato.</p>
+      <form id="qd-form" novalidate>
+        <label class="qd-campo"><span>Il tuo nome</span><input class="qd-input" type="text" id="qd-nome" name="nome" autocomplete="given-name" required/></label>
+        <label class="qd-campo"><span>La tua email</span><input class="qd-input" type="email" id="qd-email" name="email" autocomplete="email" inputmode="email" required/></label>
+        <input class="qd-hp" type="text" id="qd-sito" name="website" value="" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+        <label class="qd-check"><input type="checkbox" id="qd-privacy" required/><span>Ho letto l'<a href="/privacy/" target="_blank" rel="noopener">informativa privacy</a></span></label>
+        <label class="qd-check"><input type="checkbox" id="qd-marketing"/><span>Voglio ricevere le mail di Cristian Lecca con contenuti e proposte</span></label>
+        <p class="qd-err" id="qd-form-err" role="alert" hidden></p>
+        <button type="submit" class="qd-btn qd-btn-blocco" id="qd-invia">Scopri il tuo profilo</button>
+      </form>
+    </section>
+
+    <section id="qd-risultato" hidden aria-label="Il tuo profilo"></section>
+
+  </div>
+</main>
+
+<footer class="qd-foot">
+  <div class="qd-foot-in">
+    <span>&copy; 2026 Cristian Lecca &mdash; P.IVA IT12632010018</span>
+    <nav aria-label="Informazioni legali">
+      <a href="/privacy/">Privacy</a>
+      <a href="/cookie/">Cookie</a>
+      <a href="#gestisci-cookie" role="button" data-cl-consent-open>Gestisci le preferenze cookie</a>
+      <a href="/">Torna al sito</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/tracking.js"></script>
+<script src="/assets/quizdonna/config.js"></script>
+<script src="/assets/quizdonna/logica.js"></script>
+<script src="/assets/quizdonna/quizdonna.js"></script>
+</body>
+</html>
