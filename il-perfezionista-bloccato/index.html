@@ -360,12 +360,12 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="glass-card p-8 flex flex-col gap-4">
           <span class="font-label-md text-label-md text-tertiary uppercase tracking-widest">Primo passo</span>
-          <h3 class="font-headline-md text-xl text-on-background">Reset Notturno</h3>
+          <h3 class="font-headline-md text-xl text-on-background">Oltre la Legge dell'Attrazione</h3>
           <p class="font-body-md text-body-md text-on-surface-variant flex-1">
-            Un percorso audio guidato che lavora sul subconscio mentre dormi. Il punto di partenza ideale per approfondire il lavoro iniziato oggi.
+            Se ti sei riconosciuto nel pensiero magico (visualizzo, ma poi non succede niente) o ti blocchi proprio quando le cose iniziano a girare, parti da qui.
           </p>
-          <a href="../reset-notturno/" class="inline-block text-center bg-surface-variant hover:bg-surface-variant/80 text-on-surface font-label-md text-label-md px-6 py-3 rounded-full transition-all border border-outline-variant/40 hover:border-primary/40">
-            Scopri Reset Notturno
+          <a href="https://ipnosiapplicata.it/oltre-la-legge-dellattrazione/" class="inline-block text-center bg-surface-variant hover:bg-surface-variant/80 text-on-surface font-label-md text-label-md px-6 py-3 rounded-full transition-all border border-outline-variant/40 hover:border-primary/40">
+            Scopri il mini-corso
           </a>
         </div>
         <div class="glass-card p-8 flex flex-col gap-4" style="border-color: rgba(73,199,165,0.2);">
@@ -379,10 +379,6 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
           </a>
         </div>
       </div>
-      <p class="font-body-md text-body-md text-on-surface-variant text-center mt-10">
-        Se ti sei riconosciuto nel pensiero magico (visualizzo, ma poi non succede niente) o ti blocchi proprio quando le cose iniziano a girare, parti da qui:
-        <a href="https://ipnosiapplicata.it/oltre-la-legge-dellattrazione/" class="text-primary">Oltre la Legge dell'Attrazione</a>.
-      </p>
     </div>
   </section>
 
@@ -600,7 +596,7 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
 
 <script src="/assets/tracking.js"></script>
 <script>
-  // Eventi della pagina profilo (nessun dato personale): cta_click verso Reset Notturno
+  // Eventi della pagina profilo (nessun dato personale): cta_click verso il mini-corso
   // e Sessione di Svolta. generate_lead (method "profilo") parte da sendConsent.
   (function () {
     var PROFILI = {
@@ -611,9 +607,9 @@ fbq('track', 'PageView', {}, { eventID: window.clEventId ? clEventId() : undefin
     };
     window.clProfilo = PROFILI[location.pathname.split('/').filter(Boolean)[0] || ''] || '';
     if (!window.CLTracking) return;
-    document.querySelectorAll('main a[href$="reset-notturno/"], main a[href$="sessione-di-svolta/"]').forEach(function (a) {
+    document.querySelectorAll('main a[href$="oltre-la-legge-dellattrazione/"], main a[href$="sessione-di-svolta/"]').forEach(function (a) {
       a.addEventListener('click', function () {
-        var destination = /reset-notturno\/$/.test(a.getAttribute('href')) ? 'reset_notturno' : 'sessione_di_svolta';
+        var destination = /oltre-la-legge-dellattrazione\/$/.test(a.getAttribute('href')) ? 'oltre_attrazione' : 'sessione_di_svolta';
         CLTracking.track('cta_click', { destination: destination, profile: window.clProfilo, transport_type: 'beacon' });
       });
     });
