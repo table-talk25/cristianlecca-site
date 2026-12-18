@@ -36,9 +36,16 @@
     '.cp-title span{background:linear-gradient(135deg,#49C7A5,#3A63FF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}' +
     '.cp-btn{display:inline-block;margin-top:28px;padding:16px 32px;border:0;border-radius:12px;background:#3A63FF;color:#fff;font-family:Inter,sans-serif;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;transition:filter .2s ease,transform .1s ease}' +
     '.cp-btn:hover{filter:brightness(1.1);color:#fff}.cp-btn:active{transform:scale(.97)}' +
+    '.cp-list{margin:0;padding:28px 32px 32px;list-style:none;background:#191c1e;display:flex;flex-direction:column;gap:20px;text-align:left}' +
+    '.cp-list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:#bccac3}' +
+    '.cp-list b{color:#F5F7FA;font-weight:600}' +
+    '.cp-check{flex:0 0 auto;width:22px;height:22px;margin-top:1px;border-radius:50%;background:rgba(73,199,165,.15);color:#49C7A5;display:flex;align-items:center;justify-content:center}' +
+    '.cp-check svg{width:13px;height:13px}' +
     '.cp-btn:focus-visible,.cp-close:focus-visible{outline:2px solid #49C7A5;outline-offset:3px}' +
-    '@media (max-width:560px){.cp-hero{padding:44px 20px 28px}.cp-title{font-size:30px}.cp-text{font-size:15px}.cp-btn{display:block}}' +
+    '@media (max-width:560px){.cp-list{padding:24px 20px 28px}.cp-hero{padding:44px 20px 28px}.cp-title{font-size:30px}.cp-text{font-size:15px}.cp-btn{display:block}}' +
     '@media (prefers-reduced-motion:reduce){.cp-overlay,.cp-dialog{transition:none}}';
+
+  var CK = '<span class="cp-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>';
 
   var html = '' +
     '<div class="cp-dialog" role="dialog" aria-modal="true" aria-labelledby="cp-title" tabindex="-1">' +
@@ -48,8 +55,12 @@
         '<h2 class="cp-title" id="cp-title">Oltre la Legge <span>dell\'Attrazione</span></h2>' +
         '<p class="cp-text">Cosa succede davvero nella tua testa quando «manifesti», e come trasformarlo in azione.</p>' +
         '<a class="cp-btn cp-go" href="' + URL + '">' + CTA_LABEL + '</a>' +
-        '<p class="cp-meta"><span>5 lezioni</span><span class="cp-dot"></span><span>Workbook</span><span class="cp-dot"></span><span>Audio ipnotico serale</span></p>' +
       '</div>' +
+      '<ul class="cp-list">' +
+        '<li>' + CK + '<span><b>5 lezioni video con slide</b> (circa 54 minuti in totale), divise per argomento così puoi rivederle quando vuoi</span></li>' +
+        '<li>' + CK + '<span><b>«Il Diario del Filtro»</b>, workbook di 17 pagine in PDF su fondo bianco pronto da stampare: schede pratiche, mini-quiz, diario serale e calendario dei 60 giorni</span></li>' +
+        '<li>' + CK + '<span><b>Audio Ipnotico Serale (12 minuti)</b>, una traccia audio ipnotica da ascoltare la sera in cuffia: ti aiuta ad abbassare il rumore mentale di fine giornata e a fissare a livello profondo il nuovo filtro mentale, senza sforzo e senza lotta</span></li>' +
+      '</ul>' +
     '</div>';
 
   function open() {
