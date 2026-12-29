@@ -62,6 +62,9 @@ def scheda(q):
     if q['amazon_url']:
         azioni += ('<a class="q-btn" href="%s" target="_blank" rel="noopener noreferrer" aria-label="Vedi su Amazon: %s">Vedi su Amazon'
                    '<span class="vh">, si apre in una nuova scheda</span></a>' % (attr(q['amazon_url']), attr(nome)))
+    if q.get('amazon_url_es'):
+        azioni += ('<a class="q-more" href="%s" target="_blank" rel="noopener noreferrer" aria-label="Edizione in spagnolo su Amazon: %s">Edizione in spagnolo'
+                   '<span class="vh">, si apre in una nuova scheda</span></a>' % (attr(q['amazon_url_es']), attr(nome)))
     if pagina:
         azioni += '<a class="q-more" href="%s" aria-label="Scopri il quaderno: %s">Scopri il quaderno</a>' % (pagina, attr(nome))
     corpo = '<p>%s</p>' % esc(q['descrizione'])
