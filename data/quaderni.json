@@ -40,6 +40,16 @@
     "attivo": true
   },
   {
+    "id": "agenda-2027",
+    "titolo": "Agenda 2027 – Il percorso giornaliero verso l'autostima",
+    "formato": "completo",
+    "etichetta": "365 giorni · 504 pagine",
+    "descrizione": "Un giorno per pagina da gennaio a dicembre 2027: 365 affermazioni, sfide quotidiane, gratitudine, bilanci mensili e calendari 2027 e 2028.",
+    "copertina": "/assets/quaderni/agenda-2027.webp",
+    "amazon_url": "https://www.amazon.it/dp/B0HXVSC4L7",
+    "attivo": true
+  },
+  {
     "id": "diario-della-gratitudine-90-giorni",
     "titolo": "Il Diario della Gratitudine",
     "formato": "completo",
